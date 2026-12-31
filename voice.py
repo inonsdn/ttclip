@@ -11,6 +11,8 @@ def trim(x):
     i=np.where(np.abs(x)>.012)[0];return x[max(0,i[0]-480):i[-1]+1200]
 for q in L:
     s=q['say']
+    if s=='ไรอะนี่' and q['t']<.1 and os.path.exists('assets/opening_voice.wav'):   # the owner's own recording
+        x=wavfile.read('assets/opening_voice.wav')[1]/32768.;x=np.tanh(x*(.17/np.sqrt(np.mean(x**2)))*1.0);i=int(q['t']*SR);out[i:i+len(x)]+=x.astype(np.float32);print('opening: owner recording %.2fs'%(len(x)/SR));continue
     for a,b in D.items():s=s.replace(a,b)
     slot=q['end']-q['t'];m.speed=1.0;x=trim(m.generate(s));k=len(x)/SR/slot
     if k>1:m.speed=min(1.3,k*1.04);x=trim(m.generate(s))
