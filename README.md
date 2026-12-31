@@ -1,13 +1,13 @@
 # Daily Thai explainer clips (9:16, animated in code)
 
 Daily run:
-1. Take the first `todo` in `topics.json`. If Buffer already holds 3 or more unapproved drafts, make nothing and say so.
+1. In Buffer, list the channel's drafts and scheduled posts. If 3 or more drafts are waiting for approval, make nothing and say so. Otherwise take the first `todo` in `topics.json`. Target date: the day after the latest dated draft or scheduled post, and never earlier than tomorrow.
 2. Check every number and claim against reliable web sources; save links in the topic's `sources`. Drop any claim that cannot be confirmed; skip the topic if its main claim fails.
 3. Read `engine.js` and the closest file in `clips/`, then write `clips/NNN_slug.js`. Set `MUSIC` (pluck, dark, bub, space), `DUR` (25-35), `CUES` ([time, sound, param]) and `draw(t)`. Draw original art only: no known characters, logos or real people.
 4. Style: hook on frame 0 without fade; captions of 2-3 short lines, *highlight* in asterisks; keep text at x 90-990 and key art above y 1540 (TikTok's buttons cover below); open the first second with motion; end with a question or a takeaway.
 5. `python3 build.py NNN_slug --frames 0 3 6 ...` with a frame from every scene. LOOK at the sheet: overlaps, cut-off text, wrong anatomy. Fix, then `python3 build.py NNN_slug`.
 6. Commit the clip, its video and `topics.json` (`status`: `done`, `slug`, `caption`, `sources`). The public video URL is the raw file URL.
-7. Save it in Buffer as a DRAFT for the TikTok channel (never schedule or publish: the owner approves each clip himself). Suggested time 19:00 Asia/Bangkok the next day, automatic publishing, AI-generated flag on, at most 5 hashtags.
+7. Send the raw video URL to Buffer with `upload_asset`, wait until it is `ready`, then `create_post` with `saveToDraft: true`, `mode: customScheduled`, `dueAt` 19:00 Asia/Bangkok on the target date, `schedulingType: automatic`, `metadata.tiktok.isAiGenerated: true`, at most 5 hashtags. ALWAYS a draft: never schedule, queue or publish; the owner approves each clip himself. Read the post back and check that `status` is `draft`.
 8. Report the topic, the suggested time and the sources. If a step fails, report it and leave no draft.
 Keep at least 7 `todo` topics; add new ones without repeating. Avoid politics, religion, medical advice and news.
 
