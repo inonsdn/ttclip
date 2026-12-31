@@ -12,6 +12,9 @@ Daily run:
 8. Report the topic, the suggested time and the sources. If a step fails, report it and leave no draft.
 Keep at least 7 `todo` topics; add new ones without repeating. Avoid politics, religion, medical advice and news.
 
+## Owner voice (in progress)
+`clone.py` is ready but untested with real weights. Next: run it on the recording the owner attaches in chat, let him hear samples, and use it for narration only after he says yes. Until then, daily clips keep the Paradee voice.
+
 ## Setup
 Needs Python 3 with `playwright`, `numpy`, `scipy`, `pythaitts` (its bundled Paradee voice, Apache-2.0, works offline); Google Chrome (or set `CHROME`); `ffmpeg`. Font: Kanit (OFL, see `fonts/LICENSE`).
 Video URL: `https://raw.githubusercontent.com/inonsdn/ttclip/master/videos/NAME.mp4`
