@@ -19,7 +19,11 @@ function glow(x,y,r,c,a=1){A(a,()=>{const k=g.createRadialGradient(x,y,0,x,y,r);
 function txt(s,x,y,size,o={}){const {hl='#FFD43B',col='#fff',wt=800,sw=size*.17,al='center',ink=INK}=o;g.font=`${wt} ${size}px Kanit`;g.textBaseline='alphabetic';g.textAlign='left';g.lineJoin='round';
  const ps=s.split('*').map((q,i)=>[q,i%2]).filter(q=>q[0]);const ws=ps.map(q=>g.measureText(q[0]).width),tw=ws.reduce((a,b)=>a+b,0);let X=al=='center'?x-tw/2:al=='right'?x-tw:x;const X0=X;
  if(sw){g.strokeStyle=ink;g.lineWidth=sw;ps.forEach((q,i)=>{g.strokeText(q[0],X,y);X+=ws[i]})}X=X0;ps.forEach((q,i)=>{g.fillStyle=q[1]?hl:col;g.fillText(q[0],X,y);X+=ws[i]});return tw}
-function captions(cs,t){for(const c of cs){if(t<c.a||t>=c.b)continue;const sz=c.s||88,first=c.a===0;c.l.forEach((s,i)=>{const p=first?1:sg(t,c.a+i*.09,c.a+i*.09+.28),out=1-sg(t,c.b-.12,c.b);
+var HIDE=false;const INTRO=1.15;
+// channel gimmick: every clip opens with this, spoken and on screen
+function intro(t){HIDE=true;const z=lerp(1.35,1.12,eo(sg(t,0,.5)));g.save();g.translate(540,1050);g.scale(z,z);g.translate(-540,-1050);draw(0);g.restore();HIDE=false;g.fillStyle='rgba(10,8,30,.38)';g.fillRect(0,0,W,H);
+ const s=t<.16?lerp(1.3,.95,t/.16):lerp(.95,1,sg(t,.16,.3));at(540,960,()=>{txt('ไรอะนี่',0,0,250,{col:'#FFD43B',sw:46});txt('?!',0,270,250,{sw:46})},s,-.07+.035*Math.sin(t*22)*(1-sg(t,.2,.8)))}
+function captions(cs,t){if(HIDE)return;for(const c of cs){if(t<c.a||t>=c.b)continue;const sz=c.s||88,first=c.a===0;c.l.forEach((s,i)=>{const p=first?1:sg(t,c.a+i*.09,c.a+i*.09+.28),out=1-sg(t,c.b-.12,c.b);
  A(Math.min(p*1.6,1)*(c.b>=DUR?1:out),()=>at(540,(c.y||330)+i*sz*1.36+(1-eo(p))*46,()=>{g.font=`800 ${sz}px Kanit`;const w=g.measureText(s.replace(/\*/g,'')).width;const k=Math.min(1,900/w);g.scale(k,k);txt(s,0,0,sz)},lerp(.9,1,back(p))))})}}
 const starsD=(()=>{const r=rng(7);return Array.from({length:170},()=>[r()*W,r()*1500,.8+r()*2.2,r()*7])})();
 function stars(a,t){if(a<=0)return;starsD.forEach(([x,y,r,p])=>A(a*(.45+.4*Math.sin(t*1.7+p)),()=>circ(x,y,r,'#fff')))}
