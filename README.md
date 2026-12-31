@@ -13,7 +13,7 @@ Daily run:
 Keep at least 7 `todo` topics; add new ones without repeating. Avoid politics, religion, medical advice and news.
 
 ## Owner voice (in progress)
-`clone.py` is ready but untested with real weights. Next: run it on the recording the owner attaches in chat, let him hear samples, and use it for narration only after he says yes. Until then, daily clips keep the Paradee voice.
+`clone.py` works (first run 2027-01-01): one process per sentence, about 40 s each; more in one process fills the RAM. Check each take with a Thai speech recogniser. Use it for narration only after the owner says yes. Until then, daily clips keep the Paradee voice.
 
 ## Setup
 Needs Python 3 with `playwright`, `numpy`, `scipy`, `pythaitts` (its bundled Paradee voice, Apache-2.0, works offline); Google Chrome (or set `CHROME`); `ffmpeg`. Font: Kanit (OFL, see `fonts/LICENSE`).
