@@ -1,2 +1,5 @@
 out/
 __pycache__/
+takes/
+voice_env/
+*reference*
