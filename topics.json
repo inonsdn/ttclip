@@ -32,6 +32,170 @@
   "caption": "ถ้าจักรวาลมีอายุแค่ 1 ปี มนุษย์เพิ่งโผล่มา 12 นาทีก่อนเคาท์ดาวน์ 🎆 สวัสดีปีใหม่!\n#ความรู้ #อวกาศ #จักรวาล #ปีใหม่2027"
  },
  {
+  "n": 48,
+  "topic": "วอมแบตอึออกมาเป็นรูปอะไร",
+  "category": "สัตว์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "ลูกเต๋า",
+  "decoys": [
+   "ทรงกลม",
+   "เกลียว"
+  ],
+  "note": "ลำไส้บีบให้เป็นก้อนเหลี่ยม ไม่ใช่เพราะก้นเหลี่ยม",
+  "sources": [
+   "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes",
+   "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
+  ]
+ },
+ {
+  "n": 49,
+  "topic": "บับเบิ้ลกันกระแทก ตอนแรกตั้งใจทำเป็นอะไร",
+  "category": "สิ่งประดิษฐ์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "วอลเปเปอร์",
+  "decoys": [
+   "ที่นอน",
+   "เสื้อชูชีพ"
+  ],
+  "note": "ปี 1957 ทำวอลเปเปอร์ไม่สำเร็จ ลองเป็นฉนวนเรือนกระจกก็ไม่รอด",
+  "sources": [
+   "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+  ]
+ },
+ {
+  "n": 50,
+  "topic": "สัตว์ประจำชาติสกอตแลนด์คือตัวอะไร",
+  "category": "ประเทศแปลก",
+  "format": "guess",
+  "status": "todo",
+  "answer": "ยูนิคอร์น",
+  "decoys": [
+   "แกะ",
+   "กวาง"
+  ],
+  "note": "อยู่ในตราของกษัตริย์สกอตแลนด์มาหลายร้อยปี",
+  "sources": [
+   "https://nts.org.uk/stories/the-unicorn-scotlands-national-animal"
+  ]
+ },
+ {
+  "n": 51,
+  "topic": "เว็บแคมตัวแรกของโลก มีไว้เฝ้าอะไร",
+  "category": "เทคโนโลยี",
+  "format": "guess",
+  "status": "todo",
+  "answer": "หม้อกาแฟ",
+  "decoys": [
+   "ประตูธนาคาร",
+   "สัตว์ในสวนสัตว์"
+  ],
+  "note": "เคมบริดจ์ ปี 1991 นักวิจัยขี้เกียจเดินไปเจอหม้อเปล่า ออกเว็บปี 1993",
+  "sources": [
+   "https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
+   "https://cacm.acm.org/?p=5173"
+  ]
+ },
+ {
+  "n": 52,
+  "topic": "กองทหารนอร์เวย์มีพลตรีเป็นตัวอะไร",
+  "category": "สัตว์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "เพนกวิน",
+  "decoys": [
+   "หมีขั้วโลก",
+   "สุนัข"
+  ],
+  "note": "เซอร์นิลส์ โอลาฟ อยู่สวนสัตว์เอดินบะระ ยศกิตติมศักดิ์ เลื่อนเป็นพลตรีปี 2023 เป็นตัวที่ 3 ที่สืบชื่อ",
+  "sources": [
+   "https://www.edinburghzoo.org.uk/news/major-general-sir-nils-olav-baron-bouvet-islands"
+  ]
+ },
+ {
+  "n": 53,
+  "topic": "ที่สวิตเซอร์แลนด์ เลี้ยงสัตว์อะไรตัวเดียวแล้วผิดกฎหมาย",
+  "category": "ประเทศแปลก",
+  "format": "guess",
+  "status": "todo",
+  "answer": "หนูตะเภา",
+  "decoys": [
+   "แมว",
+   "เต่า"
+  ],
+  "note": "กฎปี 2008 ถือเป็นสัตว์สังคม ต้องมีเพื่อน จนมีบริการให้เช่าหนูตะเภา",
+  "sources": [
+   "https://blogs.loc.gov/law/2021/01/laws-involving-animals-real-and-mythical/",
+   "https://www.swissinfo.ch/eng/science/don-t-let-your-guinea-pig-get-lonely/965212"
+  ]
+ },
+ {
+  "n": 54,
+  "topic": "ดินน้ำมันแป้งโดว์ยุคแรก ขายไว้ทำอะไร",
+  "category": "สิ่งประดิษฐ์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "เช็ดเขม่าบนวอลเปเปอร์",
+  "decoys": [
+   "อุดรอยรั่ว",
+   "ทำขนม"
+  ],
+  "note": "พอบ้านเลิกเผาถ่านก็ขายไม่ออก ครูเอาไปให้เด็กเล่นแทน ห้ามใช้โลโก้แบรนด์",
+  "sources": [
+   "https://www.museumofplay.org/blog/the-history-of-play-doh-good-clean-fun/"
+  ]
+ },
+ {
+  "n": 55,
+  "topic": "แคนาดามีคลังสำรองระดับโลกของอะไร",
+  "category": "ประเทศแปลก",
+  "format": "guess",
+  "status": "todo",
+  "answer": "น้ำเชื่อมเมเปิล",
+  "decoys": [
+   "หิมะ",
+   "ปลาแซลมอน"
+  ],
+  "note": "ปี 2011-12 โดนขโมยเกือบ 3,000 ตัน เช็กสถานะคลังล่าสุดก่อนทำ มีข่าว ต.ค. 2026 ว่าอาจหมดคลัง",
+  "sources": [
+   "https://www.imf.org/external/pubs/ft/fandd/2013/06/deslauriers.htm",
+   "https://thecanadianencyclopedia.ca/en/article/great-canadian-maple-syrup-heist"
+  ]
+ },
+ {
+  "n": 56,
+  "topic": "เมืองเล็กๆ ในอะแลสกา มีนายกเทศมนตรีกิตติมศักดิ์เป็นตัวอะไรเกือบ 20 ปี",
+  "category": "สัตว์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "แมว",
+  "decoys": [
+   "กวางมูส",
+   "หมี"
+  ],
+  "note": "ชื่อสตับส์ เมืองทัลคีตนา ห้ามบอกว่าชนะเลือกตั้ง เพราะเป็นเรื่องเล่าที่ไม่จริง",
+  "sources": [
+   "https://www.smithsonianmag.com/smart-news/beloved-alaskan-cat-mayor-dies-180964188/"
+  ]
+ },
+ {
+  "n": 57,
+  "topic": "คนออกแบบกระป๋องมันฝรั่งทรงกระบอก ขอให้เอาเถ้ากระดูกไปไว้ที่ไหน",
+  "category": "สิ่งประดิษฐ์",
+  "format": "guess",
+  "status": "todo",
+  "answer": "ในกระป๋องที่ตัวเองออกแบบ",
+  "decoys": [
+   "โรงงาน",
+   "ไร่มันฝรั่ง"
+  ],
+  "note": "เฟรด บาวร์ เสียชีวิตปี 2008 ฝังเถ้าบางส่วนในกระป๋อง เล่าแบบให้เกียรติ ห้ามใช้โลโก้แบรนด์",
+  "sources": [
+   "https://content.time.com/time/business/article/0,8599,1811730,00.html"
+  ]
+ },
+ {
   "n": 5,
   "topic": "ทำไมในห้อง 23 คน มักมีคนเกิดวันเดียวกัน",
   "category": "คณิต",
