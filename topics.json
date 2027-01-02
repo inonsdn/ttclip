@@ -36,12 +36,14 @@
   "topic": "วอมแบตอึออกมาเป็นลูกเต๋า",
   "category": "สัตว์",
   "format": "reveal",
-  "status": "todo",
+  "status": "done",
   "note": "ลำไส้บีบให้เป็นก้อนเหลี่ยม ไม่ใช่เพราะก้นเหลี่ยม",
   "sources": [
    "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes",
    "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
-  ]
+  ],
+  "slug": "048_wombat_cubes",
+  "caption": "วอมแบต อุนจิเป็นลูกเต๋า! 🎲 ความลับอยู่ที่ลำไส้ยาวราว 10 เมตร #ความรู้ #สัตว์โลก #วอมแบต #รู้หรือไม่ #เรื่องแปลก"
  },
  {
   "n": 49,
