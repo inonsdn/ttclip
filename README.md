@@ -15,8 +15,8 @@ Daily run:
 8. Report the topic, the slot and the sources. If a step fails, report it and leave no draft.
 Keep at least 14 `todo` topics; add new ones without repeating. Avoid politics, religion, medical advice and news.
 
-## Guess topics (`format: guess`)
-Strange but true, in the spirit of bluffing trivia games: the true answer sounds made up. Open with the question, show three choices (`answer` and the two `decoys`, in a varied order) with a 2-3 second countdown, reveal the truth with a big reaction, then explain why in 2-3 scenes. End by asking who guessed right. The narration reads the choices. Never leave a decoy looking like a fact. Follow `note`. Write our own questions: never copy a game's cards or use its name.
+## Reveal topics (`format: reveal`)
+Strange but true. The owner's order is: "ไรอะนี่" -> the strange truth at once -> why. No question to the viewer, no choices, no countdown, and no closing question. While "ไรอะนี่" is said, the picture already shows the odd thing. The first narrated line states the truth in one short sentence. The rest explains why or how in 3-4 scenes and ends on the best detail. Follow `note`. Never copy a trivia game's cards or use its name.
 
 ## Affiliate topics
 Topics with `product` explain how an everyday product works. Those marked `hold` wait until the owner gives a link and says go. Then: at most 1 clip in 5; the clip shows that kind of product itself (drawn generically, no brand) and claims nothing the seller's page does not support; no health claims. The caption says plainly that the link earns a commission. TikTok: set `isBrandedContent: true`; captions have no clickable links, and a product basket must be added by the owner in the app. Facebook: the link goes in the caption, or the owner puts it in a comment. Never invent or look up a link.
