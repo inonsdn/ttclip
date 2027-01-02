@@ -36,3 +36,16 @@ function person(x,y,s,o={}){at(x,y,()=>{const {shirt='#FF7A59',arm=0,run=0,scare
  line([[-9,-62],[-12-sw*.6,-32],[-12-sw,0]],'#27305E',15);line([[9,-62],[12+sw*.6,-32],[12+sw,0]],'#27305E',15);rr(-25,-128,50,76,20,shirt);
  if(scared){line([[-22,-112],[-48,-140],[-26,-172]],shirt,13);line([[22,-112],[48,-140],[26,-172]],shirt,13)}else{line([[-20,-114],[-36-sw*.3,-90],[-34+sw*.8,-66]],shirt,13);line([[20,-114],[lerp(36,50,arm),lerp(-90,-132,arm)],[lerp(34,64,arm),lerp(-66,-172,arm)]],shirt,13)}
  circ(0,-160,31,'#F2B98B');g.fillStyle='#2A1B2E';g.beginPath();g.arc(0,-166,32,Math.PI*.98,Math.PI*2.02);g.fill();circ(-10,-157,scared?5:4,INK);circ(12,-157,scared?5:4,INK);if(scared)ell(1,-143,5,7,'#7B2D3A');else line([[-5,-145],[1,-142],[8,-145]],INK,3)},s)}
+
+// child, feet at x,y. arm 0..1 = arms raised, mood happy|sad, bow = girl's ribbon colour
+function kid(x,y,s,o={}){at(x,y,()=>{const {shirt='#FF7A59',pants='#3B4A8C',skin='#F2B98B',hair='#2A1B2E',arm=0,arm2=arm,mood='happy',bow=0,walk=0}=o;const w=Math.sin(walk)*14;
+ line([[-13,-48],[-14-w,-4]],pants,20);line([[13,-48],[14+w,-4]],pants,20);ell(-18-w,-2,15,9,'#2B2540');ell(18+w,-2,15,9,'#2B2540');
+ [[-1,arm],[1,arm2]].forEach(([d,a])=>{const hx=d*lerp(50,62,a),hy=lerp(-62,-152,a);line([[d*24,-100],[d*lerp(42,50,a),lerp(-82,-122,a)],[hx,hy]],shirt,16);circ(hx,hy,10,skin)});
+ rr(-31,-116,62,72,22,shirt);circ(0,-162,50,skin);circ(-49,-158,10,skin);circ(49,-158,10,skin);
+ g.fillStyle=hair;g.beginPath();g.arc(0,-168,52,Math.PI*.97,Math.PI*2.03);g.quadraticCurveTo(28,-196,0,-186);g.quadraticCurveTo(-28,-196,-52,-164);g.fill();
+ if(bow){circ(-50,-196,17,hair);circ(50,-196,17,hair);[-1,1].forEach(d=>ell(d*50,-196,9,9,bow))}
+ const e=mood=='sad'?-154:-156;circ(-18,e,6.5,INK);circ(18,e,6.5,INK);A(.55,()=>{circ(-31,-141,8,'#F58A8A');circ(31,-141,8,'#F58A8A')});
+ g.strokeStyle=INK;g.lineWidth=4.5;g.lineCap='round';g.beginPath();if(mood=='sad')g.arc(0,-128,10,Math.PI*1.15,Math.PI*1.85);else g.arc(0,-144,12,.15*Math.PI,.85*Math.PI);g.stroke()},s)}
+function balloon(x,y,r,c,t=0){line([[x,y+r],[x+Math.sin(t*2+x)*9,y+r*1.9],[x,y+r*3]],'#ffffffaa',4);ell(x,y,r*.85,r,c);poly([[x-8,y+r+10],[x+8,y+r+10],[x,y+r-4]],c);A(.5,()=>ell(x-r*.3,y-r*.4,r*.16,r*.27,'#fff',.5))}
+// calendar sheet: month in the coloured band, big text below, small line under it
+function sheet(x,y,s,mon,big,sub,o={}){at(x,y,()=>{rr(-190,-200,392,424,30,'#00000030');rr(-196,-212,392,424,30,'#FFF8E7');g.save();g.beginPath();g.roundRect(-196,-212,392,424,30);g.clip();g.fillStyle=o.c||'#E5484D';g.fillRect(-196,-212,392,112);g.restore();[-110,110].forEach(d=>rr(d-9,-240,18,54,9,'#3B2A3A'));txt(mon,0,-134,62,{sw:0});txt(big,0,o.by||88,o.bs||210,{sw:0,col:'#3A1420'});if(sub)txt(sub,0,176,58,{sw:0,col:o.c||'#E5484D'})},s,o.r||0)}

@@ -294,5 +294,33 @@
   "category": "ของใช้",
   "status": "hold",
   "product": "กาวร้อน"
+ },
+ {
+  "n": 46,
+  "topic": "ปีที่ประเทศไทยไม่มีวันเด็ก (2507)",
+  "category": "วันเด็ก",
+  "status": "done",
+  "slug": "046_no_childrens_day",
+  "caption": "เคยมีปีนึงที่ไทยไม่มีวันเด็ก! 🎈 ปีนี้วันเด็กตรงกับเสาร์ที่ 9 มกราคม ตอนเด็กๆ คุณไปเที่ยวไหน คอมเมนต์บอกหน่อย\n#ความรู้ #วันเด็ก #วันเด็กแห่งชาติ #วันเด็ก2570 #รู้หรือไม่",
+  "sources": [
+   "https://www.prachachat.net/d-life/news-1172690",
+   "https://www.thansettakij.com/content/normal_news/463648",
+   "https://www.thairath.co.th/news/society/2753398",
+   "https://www.bangkokbiznews.com/news/news-update/1264620"
+  ]
+ },
+ {
+  "n": 47,
+  "topic": "วันเด็กของแต่ละประเทศ",
+  "category": "วันเด็ก",
+  "status": "done",
+  "slug": "047_childrens_day_world",
+  "caption": "วันเด็กทั่วโลกไม่ได้ตรงกัน! 🌏 ที่ตุรกีเด็กได้ลองนั่งเก้าอี้ผู้นำประเทศด้วย ถ้าเลือกได้ อยากเป็นเด็กประเทศไหน?\n#ความรู้ #วันเด็ก #วันเด็ก2570 #รอบโลก #รู้หรือไม่",
+  "sources": [
+   "https://www.micronesia.emb-japan.go.jp/itpr_ja/11_000001_00791.html",
+   "https://timeanddate.com/holidays/turkey/national-sovereignty-children-day",
+   "https://www.un.org/en/node/44234",
+   "https://www.holidayscalendar.com/event/childrens-day"
+  ]
  }
 ]
